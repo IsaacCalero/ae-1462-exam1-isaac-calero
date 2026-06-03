@@ -1,0 +1,60 @@
+{
+  "info": {
+    "_postman_id": "5d9caac3-3e9d-4e5f-9ee0-cc9a56d075aa",
+    "name": "ae-1462-isaac-calero",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55055758",
+    "_collection_link": "https://go.postman.co/collection/55055758-5d9caac3-3e9d-4e5f-9ee0-cc9a56d075aa?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Crear Libro",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"   el principito   \",\r\n  \"author\": \"antoine de saint-exupery\",\r\n  \"priceUsd\": 10.0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/api/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar libros",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8787/api/books",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
